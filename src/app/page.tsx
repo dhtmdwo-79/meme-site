@@ -6,7 +6,7 @@ import { CATEGORIES } from "@/lib/memes";
 
 type SP = Promise<{ [key: string]: string | string[] | undefined }>;
 
-const TICKER = ["오늘의 밈", "3줄 요약", "아재 판독기", "써도 될까?", "요즘 뭐가 떴지?"];
+const TICKER = ["오늘의 밈", "3줄 요약", "써도 될까?", "요즘 뭐가 떴지?"];
 
 async function MemeList({ searchParams }: { searchParams: SP }) {
   const sp = await searchParams;
